@@ -18,7 +18,7 @@ I’m a passionate web developer focused on building responsive, user-friendly w
 
 ### 🛠️ Skills
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,js,nodejs,express,mongodb" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,js,nodejs,next.js,express,mongodb" />
 </p>
 
 
