@@ -1,5 +1,5 @@
 
-  ![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](./cover.png)
+ ![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](https://i.ibb.co/5gkw4N4w/Screenshot-2025-11-02-212419.png)
 
  
 
