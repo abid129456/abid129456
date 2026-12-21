@@ -1,5 +1,5 @@
 
-  ![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](https://ibb.co.com/ZRLfDs6G)
+  ![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](./cover.png)
 
  
 
