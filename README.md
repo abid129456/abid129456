@@ -1,5 +1,5 @@
 
-![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](PASTE_DIRECT_IMAGE_URL_HERE)
+![Full Stack Web Developer | JavaScript, React, Node.js, Express & MongoDB | Tailwind Enthusiast](./cover.png)
 
  
 
